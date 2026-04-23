@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Earth</title>
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Green Earth</h2>
+
+  <ul class="nav-links">
+    <li>About</li>
+    <li>Gallery</li>
+    <li>Plant a Tree</li>
+  </ul>
+
+  <button class="btn-yellow">Plant a Tree</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+  <!-- LEFT LEAF -->
+  <img src="./B12A06-Green-Earth/assets/hero-leaf1.png" class="leaf left">
+
+  <!-- RIGHT LEAF -->
+  <img src="./B12A06-Green-Earth/assets/hero-leaf1.png" class="leaf right">
+
+  <div class="hero-content">
+    <h1>Plant a Tree, Grow a Future</h1>
+    <p>Join our mission to plant 1 million trees and make the Earth greener for future generations.</p>
+    <button class="btn-yellow">Get Involved</button>
+  </div>
+
+</section>
+
+
+
+<!-- MAIN -->
+<section class="container">
+
+  <!-- CATEGORY -->
+  <aside class="categories">
+    <h3>Categories</h3>
+    <ul id="categoryList"></ul>
+  </aside>
+
+  <!-- PRODUCTS -->
+  <div class="plants">
+    <h2>Choose Your Trees</h2>
+    <div id="plantsContainer" class="grid"></div>
+  </div>
+
+  <!-- CART -->
+  <aside class="cart">
+    <h3>Your Cart</h3>
+    <ul id="cartItems"></ul>
+    <h4>Total: ৳ <span id="total">0</span></h4>
+  </aside>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+  <div>
+    <h2>About Campaign</h2>
+    <p>Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we’ve planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.</p>
+  <ul>
+    <li>Restoration of natural habitats</li>
+    <li>Improvement of air quality</li>
+    <li>Support for local communities</li>
+  
+  </ul>
+  </div>
+  
+</section>
+<section class="impact-section">
+    <div class="container">
+        <h2 class="section-title">Our Impact</h2>
+        
+        <div class="impact-grid">
+            <div class="impact-card">
+                <h3 class="stat-number" data-target="500000">0</h3>
+                <span class="stat-suffix">K+</span>
+                <p class="stat-label">Trees Planted</p>
+            </div>
+
+            <div class="impact-card">
+                <h3 class="stat-number" data-target="120">0</h3>
+                <span class="stat-suffix">+</span>
+                <p class="stat-label">Communities Involved</p>
+            </div>
+
+            <div class="impact-card">
+                <h3 class="stat-number" data-target="30">0</h3>
+                <span class="stat-suffix">+</span>
+                <p class="stat-label">Countries Reached</p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="donate-section">
+    <div class="donate-container">
+        <h2 class="donate-title">Plant a Tree Today</h2>
+        
+        <form id="donateForm" class="donate-card">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email Address" required>
+            
+            <div class="select-wrapper">
+                <select id="treeSelect" required>
+                    <option value="" disabled selected>Number of Trees</option>
+                    <option value="1">1 Tree</option>
+                    <option value="5">5 Trees</option>
+                    <option value="10">10 Trees</option>
+                    <option value="custom">Custom Amount</option>
+                </select>
+            </div>
+
+            <button type="submit" class="donate-btn">Donate Now</button>
+        </form>
+
+        <p class="copyright">© 2025 Green Earth. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eef7f0;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: #1b5e20;
+  color: white;
+}
+
+.logo {
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #ffb300;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  background: #dff3e3;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* TEXT */
+.hero-content h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+.hero-content p {
+  font-size: 14px;
+  margin: 10px 0 20px;
+  color: #555;
+}
+
+.btn-yellow {
+  background: #FACC15;
+  color: #15803D;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* LEAF IMAGES */
+.leaf {
+  position: absolute;
+  width: 180px;
+}
+
+.left {
+  left: 40px;
+  top: 40px;
+}
+
+.right {
+  right: 40px;
+  top: 40px;
+  transform: scaleX(-1);
+}
+
+
+
+/* MAIN */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+/* CATEGORY */
+.categories {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.categories li {
+  padding: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.categories li:hover {
+  background: #e0f2e9;
+}
+
+/* PRODUCTS */
+.plants h2 {
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  background: #ccc;
+  border-radius: 8px;
+}
+
+.badge {
+  font-size: 12px;
+  background: #e8f5e9;
+  padding: 3px 8px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+.card button {
+  width: 100%;
+  margin-top: 10px;
+  color: white;
+  background:#15803D;
+  border: none;
+  padding: 8px;
+  border-radius: 20px;
+}
+
+/* CART */
+.cart {
+  background: #fff3e0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  padding: 40px;
+  gap: 20px;
+}
+
+.about img {
+  width: 40%;
+  border-radius: 10px;
+}
+
+:root {
+    --mint-bg: #d9ede6; /* Light green background */
+    --card-bg: #fdf6e9; /* Cream card color */
+    --text-dark: #2d4a43; /* Dark green text */
+}
+
+.impact-section {
+    background-color: var(--mint-bg);
+    padding: 80px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--text-dark);
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.impact-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.impact-card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.stat-number {
+    display: inline-block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.stat-suffix {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+.stat-label {
+    color: #15803D;
+    margin-top: 10px;
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+:root {
+    --card-green: #15803D;
+    --yellow-btn: #f4b41a;
+    --white: #ffffff;
+}
+
+.donate-section {
+    background-color: #15803D;
+    padding: 60px 20px 20px 20px;
+    text-align: center;
+    color: var(--white);
+    font-family: 'Arial', sans-serif;
+}
+
+.donate-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.donate-card {
+    background-color: var(--card-green);
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+input::placeholder {
+    color: #a0a0a0;
+}
+
+.donate-btn {
+    background-color: var(--yellow-btn);
+    color: #2d4a43; /* Darker text for contrast */
+    border: none;
+    padding: 14px;
+    border-radius: 25px; /* Rounded pill shape from your design */
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: #e0a316;
+}
+
+.copyright {
+
+    margin-top: 50px;
+    font-size: 12px;
+    opacity: 100%;
+    background-color: #1b5e20;
+}
+
+/* ACTIVE CATEGORY */
+.categories li.active {
+  background: #15803D;
+  color: white;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-box {
+  background:white;
+  padding:20px;
+  width:300px;
+  border-radius:10px;
+  position:relative;
+}
+
+#closeModal {
+  position:absolute;
+  right:10px;
+  top:10px;
+  cursor:pointer;
+}
+
+/* SPINNER */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 5px solid #ccc;
+  border-top: 5px solid green;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Simple mobile adjustment */
+@media (max-width: 480px) {
+    .donate-card {
+        padding: 20px;
+    }
+}
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about {
+    flex-direction: column;
+  }
+
+  .about img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+   .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    height: 250px;
+  }
+
+  .leaf {
+    width: 120px;
+  }
+}
